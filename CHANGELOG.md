@@ -1,16 +1,15 @@
-# Cambios
+# Cambios — extensión de Chrome
 
-## 1.3.8 — extensión
+## 1.3.8
 - Indicador vivo de trabajo: puntos animados y cronómetro (`m:ss`) con el paso real.
 - Se muestran siempre los errores de turno (antes se ocultaban con la traza apagada).
-- Login tolerante: detecta formularios de Odoo con otros nombres de campo y considera
-  “sesión abierta” cuando no hay formulario.
-- El worker no puede quedarse sin polling (auto-sanación y acción `heal`).
+- Login tolerante: reconoce formularios de Odoo con otros nombres de campo y considera
+  “sesión abierta” cuando no hay formulario de login.
+- El worker no puede quedarse sin polling: auto-sanación al detectar que no hay loop vivo.
 - Riel de flujo con la secuencia real de pantallas recorridas.
 - Videollamada (Jitsi) dentro del panel.
+- Guardado explícito de la pairing URL: marca “cambios sin guardar” y muestra la URL vigente.
 
-## 1.3.0 — plugin (backoffice)
-- Memoria de casos local por instancia (buscar/guardar/listar), sin dependencias.
-- Catálogo en vivo de la instancia (versión, menús, campos, acciones, grupos).
-- Política de 5 etapas, modo consulta con candados en código y presupuesto de pasos.
-- Consulta de la documentación oficial de la versión y de la base de conocimiento local.
+## 1.3.0
+- Modo consulta con avisos por etapa, capturas en el chat y traza opcional.
+- Preguntas y aprobaciones dentro del panel (sin salir a la ventana de DSH).

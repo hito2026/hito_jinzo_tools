@@ -1,27 +1,23 @@
-# Hito Jinzo Tools
+# Odoo Compuser — extensión de Chrome
 
-Herramientas de Hito para clientes. Cada herramienta ocupa una carpeta con su propia
-documentación.
+Chat de soporte funcional de Odoo **dentro de Chrome**, con computer use sobre tu propia
+pestaña: navega, lee la pantalla, te muestra capturas y te contesta con la ruta exacta, los
+campos y los pasos.
 
-## Odoo Compuser — extensión de Chrome + backoffice
+En esta etapa trabaja en **modo consulta**: puede mirar, navegar y buscar, pero **no escribe
+ni modifica datos** en Odoo.
 
-Agente de soporte funcional de Odoo que trabaja **sobre tu propia pestaña de Odoo**
-(computer use: navega, lee la pantalla, muestra capturas) y te contesta en un chat dentro
-de Chrome. En esta etapa trabaja en **modo consulta**: puede mirar, navegar y buscar, pero
-**no escribe ni modifica datos**.
+## Descargar
 
-### Descargar
-
-| Archivo | Qué es | Versión |
+| Archivo | Versión | Tamaño |
 | --- | --- | --- |
-| [`downloads/odoo-compuser-v2-extension-1.3.8.zip`](downloads/odoo-compuser-v2-extension-1.3.8.zip) | Extensión de Chrome (80 KB) | 1.3.8 |
-| [`downloads/dsh-odoo-compuser-v2-bundle-1.3.0.zip`](downloads/dsh-odoo-compuser-v2-bundle-1.3.0.zip) | Plugin del backoffice DSH (60 KB) | 1.3.0 |
+| [`downloads/odoo-compuser-v2-extension-1.3.8.zip`](downloads/odoo-compuser-v2-extension-1.3.8.zip) | 1.3.8 | 80 KB |
 
-También en [Releases](../../releases) con historial por versión.
+También en [Releases](../../releases), con historial por versión.
 
-### Instalar la extensión (una vez)
+## Instalar (una vez)
 
-1. Descargá el ZIP de la extensión y **descomprimilo** (Chrome no acepta el ZIP directo).
+1. Descargá el ZIP y **descomprimilo** (Chrome no acepta el ZIP directo).
 2. Abrí `chrome://extensions` → activá **Modo desarrollador**.
 3. **Cargar descomprimida** → elegí la carpeta descomprimida.
 4. Abrí el panel **Odoo Compuser** en tu backoffice y copiá la *pairing URL*.
@@ -31,20 +27,22 @@ También en [Releases](../../releases) con historial por versión.
 > El identificador de la extensión depende de la ruta de la carpeta: si la movés, el pareo
 > guardado (URL y token) se pierde. Dejala en un lugar fijo.
 
-### Qué necesitás del lado del backoffice
+## Qué necesitás para usarla
 
-Un servidor con **DSH** y el plugin instalado en un perfil `web` con puerto fijo.
-El procedimiento completo (Linux y macOS, con verificación y checklist) está en
-[`docs/MIGRACION-WEB.md`](docs/MIGRACION-WEB.md).
+- **El backoffice** (servidor con DSH y el panel Odoo Compuser) que te provee tu
+  implementador: de ahí sale la *pairing URL*.
+- **Una pestaña de Odoo abierta y con sesión iniciada** en ese Chrome: el agente trabaja
+  sobre esa pestaña, no sobre un navegador aparte.
 
-### Cómo se comporta
+## Cómo se comporta
 
 - Trabaja en **etapas** y te avisa en cada una: entender → ubicar → fundamentar → responder → cerrar.
 - Responde con la **ruta exacta** del menú, los campos y los pasos; cita la documentación
   oficial de Odoo de tu versión.
 - **No inventa**: si no lo vio en tu instancia, lo dice.
 - Si el arreglo requiere escribir en Odoo, **te explica los pasos** para que lo hagas vos.
+- Muestra un riel con el **recorrido real** de pantallas y un indicador con el tiempo de trabajo.
 
-### Versiones
+## Versiones
 
-Ver [Releases](../../releases). Cada release trae los ZIP de esa versión.
+Ver [Releases](../../releases). Cada release trae el ZIP de la extensión de esa versión.
