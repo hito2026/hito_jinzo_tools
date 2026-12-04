@@ -11,7 +11,7 @@ ni modifica datos** en Odoo.
 
 | Archivo | Versión | Tamaño |
 | --- | --- | --- |
-| [`downloads/odoo-compuser-v2-extension-1.5.1.zip`](downloads/odoo-compuser-v2-extension-1.5.1.zip) | 1.5.1 | 80 KB |
+| [`downloads/odoo-compuser-v2-extension-1.5.2.zip`](downloads/odoo-compuser-v2-extension-1.5.2.zip) | 1.5.2 | 80 KB |
 
 También en [Releases](../../releases), con historial por versión.
 
